@@ -22,8 +22,12 @@ redirect_from:
   <div class="hero-copy">
     <h2 class="about-label" id="about-me">About me</h2>
     <div class="biography">
-      {% capture intro %}{% include_relative includes/intro.md %}{% endcapture %}
-      {{ intro | remove_first: '# About Me' | markdownify }}
+      {% capture intro %}{% include homepage/intro.md %}{% endcapture %}
+      {{ intro | markdownify }}
+    </div>
+    <div class="profile-actions">
+      <a class="button-link" href="#publications">Selected Research ↓</a>
+      <a class="button-link button-secondary" href="/files/chi-kit-ng-cv.pdf" download>Download CV (PDF)</a>
     </div>
   </div>
 </section>
@@ -31,9 +35,8 @@ redirect_from:
 <section class="home-section news-section" aria-labelledby="news">
   <div class="section-heading"><h2 id="news">News</h2></div>
   <div id="news-list" class="news-list">
-    {% capture news %}{% include_relative includes/news.md %}{% endcapture %}
-    {% assign news_heading = news | strip | newline_to_br | split: '<br />' | first %}
-    {{ news | remove_first: news_heading | markdownify }}
+    {% capture news %}{% include homepage/news.md %}{% endcapture %}
+    {{ news | markdownify }}
   </div>
   <button type="button" class="text-button news-toggle" aria-expanded="false" aria-controls="news-list" hidden>Show all updates ↓</button>
   {% include activities.html %}
@@ -49,7 +52,7 @@ redirect_from:
         {% if paper.preview %}
         <video controls muted loop playsinline preload="none" poster="{{ paper.poster }}" data-preview="{{ paper.preview }}" aria-label="{{ paper.short | escape }} demonstration preview">Your browser does not support embedded video. <a href="{{ paper.video }}">Watch the demonstration</a>.</video>
         {% else %}
-        <a class="figure-link" href="{{ paper.figure }}" data-figure aria-label="Enlarge {{ paper.short | escape }} figure"><img src="{{ paper.figure }}" alt="{{ paper.alt | escape }}" loading="lazy" decoding="async" width="320" height="208"><span class="figure-expand" aria-hidden="true">↗</span></a>
+        <a class="figure-link" href="{{ paper.figure }}" data-figure aria-label="Enlarge {{ paper.short | escape }} figure"><img src="{{ paper.thumbnail | default: paper.figure }}" alt="{{ paper.alt | escape }}" loading="lazy" decoding="async" width="320" height="208"><span class="figure-expand" aria-hidden="true">↗</span></a>
         {% endif %}
       </div>
       <div class="publication-copy">
@@ -65,25 +68,24 @@ redirect_from:
   <details class="all-publications" id="all-publications">
     <summary><span>Full publication list</span><span class="details-hint">All papers & collaborations <b aria-hidden="true">+</b></span></summary>
     <div class="full-publication-content">
-      {% capture publications %}{% include_relative includes/pub.md %}{% endcapture %}
-      {% assign publication_heading = publications | strip | newline_to_br | split: '<br />' | first %}
-      {{ publications | remove_first: publication_heading | markdownify }}
+      {% capture publications %}{% include homepage/pub.md %}{% endcapture %}
+      {{ publications | markdownify }}
     </div>
   </details>
 </section>
 
 <section class="home-section experience-section">
-  {% capture experience %}{% include_relative includes/research-experience.md %}{% endcapture %}
+  {% capture experience %}{% include homepage/research-experience.md %}{% endcapture %}
   {{ experience | markdownify }}
 </section>
 
 <section class="home-section honors-section">
-  {% capture honors %}{% include_relative includes/honers.md %}{% endcapture %}
-  {{ honors | replace: '# 🎖 Honors and Awards', '## Honors & awards' | markdownify }}
+  {% capture honors %}{% include homepage/honers.md %}{% endcapture %}
+  {{ honors | markdownify }}
 </section>
 
 <section class="home-section background-section" aria-label="Education, service and teaching">
-  {% capture background %}{% include_relative includes/others.md %}{% endcapture %}
+  {% capture background %}{% include homepage/others.md %}{% endcapture %}
   {% assign background_blocks = background | split: '## ' %}
   {% for block in background_blocks %}{% assign block_content = block | strip %}{% unless block_content == '' %}
   <div class="background-block">{{ '## ' | append: block_content | replace: '📖 ', '' | replace: '👨‍🔬 ', '' | replace: '👨‍🏫 ', '' | replace: '🗣️ ', '' | markdownify }}</div>

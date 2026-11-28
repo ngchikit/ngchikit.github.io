@@ -1,9 +1,8 @@
-# 🔥 News {#news}
 - *10.2026*: Two papers accepted to CoRL 2026 workshops — [Do Robots Need World Models?](https://do-robots-need-world-models.github.io/) and [Oops, I Erred](https://workshop.oopsie-data.com/). Congratulations to CUHK Year 3 undergraduates Tianchun and Lintao!
-- *10.2026*: EBV-CAN preprint released — [EBV-CAN: Vision–Language Grounding for Contact-Aided Endoscope Navigation](https://arxiv.org/abs/2610.30786).
-- *10.2026*: MPRF preprint released — [Multimodal Progress-Residual Fusion for Anticipating Navigation Retreat in Robotic Flexible Endoscopy](https://arxiv.org/abs/2610.31028).
-- *10.2026*: EndoVLA-OOV preprint released — [EndoVLA-OOV: Language-Conditioned Out-of-View Target Acquisition in Robotic Endoscopy](https://arxiv.org/abs/2610.24747).
-- *10.2026*: EndoRSI preprint released — [EndoRSI: Physical-Evidence-Driven Recursive Improvement of Endoscopic Robot Policies](https://arxiv.org/abs/2610.13376).
+- *10.2026*: [EBV-CAN](https://arxiv.org/abs/2610.30786) preprint — grounding language instructions in a bird’s-eye view for endoscope navigation.
+- *10.2026*: [MPRF](https://arxiv.org/abs/2610.31028) preprint — predicting when operators will retract an endoscope.
+- *10.2026*: [EndoVLA-OOV](https://arxiv.org/abs/2610.24747) preprint — following language instructions to find targets outside the endoscope’s view.
+- *10.2026*: [EndoRSI](https://arxiv.org/abs/2610.13376) preprint — improving robot policies using evidence from physical experiments.
 - *9.2026*: Our work on Flexible Whole-body Tactile Sensing on a Soft Continuum Robot got the best poster award in [[IROS workshop](https://sites.google.com/view/iros26-ws-robot4tissuesurgery/home)] 🎉
 - *9.2026*: Our work on visual quality examination of colonscopy accepted by top clinical conference [[UEG 2026](https://ueg.eu/week)] 🎉
 - *8.2026*: EndoLIFT preprint released — bidirectional endoscopic control with language-disambiguated intent. [[paper](https://arxiv.org/abs/2608.20478)]

@@ -80,6 +80,7 @@ exclude:
   - Gruntfile.js
   - LICENSE
   - README
+  - docs/README-zh.md
   - Rakefile
   - assets/js/_main.js
   - assets/js/plugins
@@ -106,7 +107,6 @@ exclude:
   - _pages/research-mprf.html
   - _pages/research-endovla-oov.html
   - _pages/research-endorsi.html
-  - _pages/includes/projects.md
 keep_files:
   - .git
   - .svn
