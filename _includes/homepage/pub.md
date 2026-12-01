@@ -1,5 +1,7 @@
 <sup>&#42;</sup> equal contribution · <sup>&#8224;</sup> corresponding author. Full list on [Google Scholar](https://scholar.google.com/citations?user=G9cJp_MAAAAJ).
 
+- `Preprint 2026` [AirwayView: Learning to Improve and Hold Decision-Sufficient Views at Airway Junctions](https://arxiv.org/abs/2611.41256), **Chi Kit Ng**<sup>&#42;</sup>, Lintao Song<sup>&#42;</sup>, Jinsong Lin<sup>&#42;</sup>, Xinxin Liu, Ho Yin Chim, Zhiqing Tang, Tianao Ren, Sze Hang Ng, Hongliang Ren<sup>&#8224;</sup>.
+
 - `Preprint 2026` [EBV-CAN: Vision–Language Grounding for Contact-Aided Endoscope Navigation](https://arxiv.org/abs/2610.30786), **Chi Kit Ng**<sup>&#42;</sup>, Shuchang Liu<sup>&#42;</sup>, Jinsong Lin<sup>&#42;</sup>, Yidong Zhang, Xizi Wang, Ho Yin Chim, Hongliang Ren<sup>&#8224;</sup>.
 
 - `Preprint 2026` [Multimodal Progress-Residual Fusion for Anticipating Navigation Retreat in Robotic Flexible Endoscopy](https://arxiv.org/abs/2610.31028), **Chi Kit Ng**<sup>&#42;</sup>, Tianchun Wu<sup>&#42;</sup>, Jiachen Sun<sup>&#42;</sup>, Yuming Sun, Jianru Zhang, Hongliang Ren<sup>&#8224;</sup>.

@@ -1,3 +1,5 @@
+- *11.2026*: [AirwayView](https://arxiv.org/abs/2611.41256) preprint — helping robotic bronchoscopes adjust and hold a clear view before branch selection.
+- *11.2026*: Our work won a Bronze Medal at the 6th Asia Exhibition of Innovations and Inventions Hong Kong!
 - *10.2026*: Two papers accepted to CoRL 2026 workshops — [Do Robots Need World Models?](https://do-robots-need-world-models.github.io/) and [Oops, I Erred](https://workshop.oopsie-data.com/). Congratulations to CUHK Year 3 undergraduates Tianchun and Lintao!
 - *10.2026*: [EBV-CAN](https://arxiv.org/abs/2610.30786) preprint — grounding language instructions in a bird’s-eye view for endoscope navigation.
 - *10.2026*: [MPRF](https://arxiv.org/abs/2610.31028) preprint — predicting when operators will retract an endoscope.

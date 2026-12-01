@@ -46,6 +46,19 @@
     "thumbnail": "/assets/research/endorsi-thumb.webp"
   },
   {
+    "id": "airwayview",
+    "short": "AirwayView",
+    "year": 2026,
+    "venue": "Preprint",
+    "description": "Adjusts and holds the bronchoscopic view to reveal candidate branches at airway junctions.",
+    "figure": "/assets/research/airwayview.png",
+    "alt": "AirwayView task diagram showing how camera corrections reveal competing airway branches before a hold decision.",
+    "title": "AirwayView: Learning to Improve and Hold Decision-Sufficient Views at Airway Junctions",
+    "paper": "https://arxiv.org/abs/2611.41256",
+    "authors": "<strong>Chi Kit Ng</strong><sup>&#42;</sup>, Lintao Song<sup>&#42;</sup>, Jinsong Lin<sup>&#42;</sup>, Xinxin Liu, Ho Yin Chim, Zhiqing Tang, Tianao Ren, Sze Hang Ng, Hongliang Ren<sup>&#8224;</sup>.",
+    "thumbnail": "/assets/research/airwayview-thumb.webp"
+  },
+  {
     "id": "ebv-can",
     "short": "EBV-CAN",
     "year": 2026,
