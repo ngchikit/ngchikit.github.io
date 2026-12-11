@@ -11,6 +11,7 @@
 **Teaching Assistantships**  
 - 2024–2026 Spring — **ELEG3103 Robotic Perception and Intelligence**  
 - 2024–2026 Fall — **ELEG2202 Fundamentals of Electric Circuits**
+- Tutor Commendation 2025-26
 
 **Mentees**  
 - **Yuqing Wei** · UG FYP → HKPFS
