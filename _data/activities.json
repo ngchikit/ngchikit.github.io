@@ -36,6 +36,96 @@
     ]
   },
   {
+    "id": "iros-2026",
+    "title": "IROS 2026",
+    "date": "09.2026",
+    "datetime": "2026-09",
+    "summary": "Our team at the poster session in Pittsburgh.",
+    "photos": [
+      {
+        "src": "/assets/activities/iros-2026/team.webp",
+        "label": "Poster session",
+        "alt": "Nine illustrated attendees in front of a poster on steerable balloon endoscopes at IROS 2026",
+        "caption": "IROS 2026 · Poster session in Pittsburgh",
+        "width": 1280,
+        "height": 960,
+        "thumbnail": "/assets/activities/iros-2026/team-thumb.webp"
+      }
+    ]
+  },
+  {
+    "id": "hk-innovation-2026",
+    "title": "Hong Kong University Student Innovation & Entrepreneurship Competition",
+    "date": "05.2026",
+    "datetime": "2026-05",
+    "summary": "Our team at the finals.",
+    "photos": [
+      {
+        "src": "/assets/activities/hk-innovation-2026/finals.webp",
+        "label": "Finals",
+        "alt": "Three illustrated teammates in front of the competition backdrop at the final judging",
+        "caption": "12th Hong Kong University Student Innovation & Entrepreneurship Competition · Final judging",
+        "width": 1080,
+        "height": 810,
+        "thumbnail": "/assets/activities/hk-innovation-2026/finals-thumb.webp"
+      }
+    ]
+  },
+  {
+    "id": "robio-2025",
+    "title": "ROBIO 2025",
+    "date": "12.2025",
+    "datetime": "2025-12",
+    "summary": "I presented our work on contact-aided navigation for robotic endoscopes.",
+    "photos": [
+      {
+        "src": "/assets/activities/robio-2025/talk.webp",
+        "label": "Talk & Q&A",
+        "alt": "Four scenes from the ROBIO 2025 oral presentation and audience discussion, with illustrated speakers and attendees",
+        "caption": "ROBIO 2025 · Contact-aided navigation talk and Q&A",
+        "width": 1108,
+        "height": 624,
+        "thumbnail": "/assets/activities/robio-2025/talk-thumb.webp"
+      }
+    ]
+  },
+  {
+    "id": "corl-2025",
+    "title": "CoRL 2025",
+    "date": "09.2025",
+    "datetime": "2025-09",
+    "summary": "I presented EndoVLA at a spotlight session in Seoul.",
+    "photos": [
+      {
+        "src": "/assets/activities/corl-2025/banquet.webp",
+        "label": "Banquet",
+        "alt": "Three illustrated attendees next to the CoRL 2025 banquet sign in Seoul",
+        "caption": "CoRL 2025 · Conference banquet in Seoul",
+        "width": 1222,
+        "height": 1280,
+        "thumbnail": "/assets/activities/corl-2025/banquet-thumb.webp"
+      },
+      {
+        "src": "/assets/activities/corl-2025/spotlight.webp",
+        "label": "Spotlight",
+        "alt": "EndoVLA spotlight slide with an illustrated presenter in the upper left corner",
+        "caption": "CoRL 2025 · EndoVLA spotlight talk",
+        "width": 1280,
+        "height": 719,
+        "thumbnail": "/assets/activities/corl-2025/spotlight-thumb.webp"
+      },
+      {
+        "src": "/assets/activities/corl-2025/poster.jpg",
+        "label": "Poster",
+        "alt": "EndoVLA poster showing the two training phases and autonomous tracking results in endoscopy",
+        "caption": "CoRL 2025 · EndoVLA research poster",
+        "width": 1280,
+        "height": 600,
+        "thumbnail": "/assets/activities/corl-2025/poster-thumb.webp"
+      }
+    ]
+  },
+  {
     "id": "ces-2025",
     "title": "CES 2025",
     "date": "01.2025",

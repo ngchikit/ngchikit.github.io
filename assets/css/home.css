@@ -82,6 +82,7 @@ sup { font-size:.72em; line-height:0; }
 .activity-rail { display:flex; gap:8px; overflow-x:auto; scroll-snap-type:x mandatory; overscroll-behavior-x:contain; scrollbar-width:thin; scrollbar-color:#c3cbd5 transparent; padding-bottom:5px; }
 .activity-photo { position:relative; flex:0 0 140px; height:96px; overflow:hidden; scroll-snap-align:start; border:1px solid var(--line); border-radius:4px; background:var(--wash); }
 .activity-photo img { width:100%; height:100%; object-fit:cover; object-position:center 30%; }
+#activity-corl-2025-photos .activity-photo:first-child img { object-position:center top; }
 .activity-photo:hover { border-color:var(--blue); }
 .activity-photo:focus-visible { outline-offset:-3px; }
 .activity-photo-label { position:absolute; left:5px; bottom:5px; padding:1px 5px; border-radius:2px; background:rgba(20,28,39,.8); color:#fff; font-size:10px; line-height:1.6; }
