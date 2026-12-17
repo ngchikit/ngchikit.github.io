@@ -1,3 +1,4 @@
+- *12.2026*: One paper accepted at ICLR 2027 — [EndoWAM: A Grounded World-Action Model for Generalizable Endoscopic Navigation](https://arxiv.org/abs/2608.01221).
 - *12.2026*: [IntervalSup-PB](https://arxiv.org/abs/2612.24677) preprint — estimating effective inspection time from colonoscopy videos using coarse temporal annotations.
 - *11.2026*: [AirwayView](https://arxiv.org/abs/2611.41256) preprint — helping robotic bronchoscopes adjust and hold a clear view before branch selection.
 - *11.2026*: Our work won a Bronze Medal at the 6th Asia Exhibition of Innovations and Inventions Hong Kong!
